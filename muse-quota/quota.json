@@ -1,11 +1,1 @@
-{
-  "plan": "free",
-  "used_percent": 16,
-  "remaining_percent": 84,
-  "reset_at": "2026-12-10T10:37:00+08:00",
-  "reset_text": "Weekly limit resets Dec 10 at 10:37 AM CST",
-  "extra_used_percent": 0,
-  "extra_remaining_text": "31B tokens left",
-  "updated_at": "2026-12-07T03:23:33+08:00",
-  "source": "muse-relay-v1"
-}
+{"extra_remaining_text":"31B tokens left","extra_used_percent":0,"plan":"free","remaining_percent":84,"reset_at":"2026-12-10T10:37:00+08:00","reset_text":"Weekly limit resets Dec 10 at 10:37 AM CST","source":"muse-relay-v1","updated_at":"2026-12-07T06:23:43+08:00","used_percent":16}
