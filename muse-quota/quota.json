@@ -1,11 +1,11 @@
 {
   "plan": "free",
-  "used_percent": 21,
-  "remaining_percent": 79,
+  "used_percent": 22,
+  "remaining_percent": 78,
   "reset_at": "2026-12-31T10:37:00+08:00",
   "reset_text": "Weekly limit resets Dec 31 at 10:37 AM CST",
   "extra_used_percent": 0,
   "extra_remaining_text": "31B tokens left",
-  "updated_at": "2026-12-29T09:24:30+08:00",
+  "updated_at": "2026-12-29T12:23:43+08:00",
   "source": "muse-relay-v1"
 }
